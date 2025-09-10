@@ -1,0 +1,128 @@
+#frontpage {
+  padding: 30px;
+  position: relative;
+}
+
+.frontpage__title>p {
+  color: white;
+  font-size: 48px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.frontpage__container {
+  display: flex;
+  justify-content: center;
+}
+
+.frontpage__container>img {
+  width: 300px;
+  transition: all 0.1s;
+}
+
+.frontpage__container>img:hover {
+  transform: scale(1.04);
+}
+
+.frontpage__subtitle>p {
+  color: white;
+  font-size: 24px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.frontpage__chibis>img {
+  position: absolute;
+  /* z-index: -1; */
+  transition: all 0.1s;
+  animation: jump 4s infinite  ;
+}
+
+.frontpage__chibis>img:hover {
+  transform: scale(1.04);
+}
+
+.frontpage__chibis__monika {
+  bottom: 0;
+}
+
+.frontpage__chibis__natsuki {
+  bottom: 0;
+  right: 20px;
+}
+
+.frontpage__chibis__yuri {
+  top: 20px;
+  right: 20px;
+}
+
+.frontpage__chibis__sayori {
+  top: 20px;
+}
+
+@keyframes jump {
+  0%,100%,70% {
+    transform: translateX(0) translateY(0);
+  }
+  10%,60%{
+    transform: translateX(15px) translateY(-30px); 
+  }
+  20%,50% {
+    transform: translateX(30px) translateY(0px);
+  }
+
+ 
+
+  /* 75% {
+                transform: translateX(80px) translateY(-60px);
+            } */
+}
+
+/* #front-page {
+  background-image: url("https://www.dokidokispanish.club/assets/gui/Logo_DDSC.png");
+  background-size: 30%;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  height: 88dvh;
+
+  display: flex;
+  flex-direction: column;
+  padding-inline: 5%;
+  gap: 16px;
+
+  aside {
+    width: 100%;
+    height: 50%;
+    display: flex;
+
+    &:first-child {
+      align-items: center;
+    }
+
+    &:last-child {
+      height: 30%;
+      align-items: end;
+      justify-content: end;
+    }
+    h1 {
+      width: 400px;
+      font-size: 3rem;
+      font-weight: 300;
+
+      text-wrap: balance;
+    }
+
+    h2 {
+      width: 300px;
+      font-weight: 300;
+    }
+  }
+}
+@media screen and (max-width: 500px) {
+  #front-page {
+    margin-top: 10dvh !important;
+    background-size: 100% !important;
+  }
+} */
